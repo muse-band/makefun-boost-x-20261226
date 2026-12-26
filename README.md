@@ -1,8 +1,8 @@
 # Boost make.fun posts 20261226
 
-![make.fun](https://make.fun/badge/boost-x-daily-20261226-2000.svg)
-![rank](https://make.fun/badge/boost-x-daily-20261226-2000/muse-band/makefun-boost-x-20261226/rank.svg)
-![reward](https://make.fun/badge/boost-x-daily-20261226-2000/muse-band/makefun-boost-x-20261226/reward.svg)
+[![make.fun · boost-x-daily-20261226-2000](https://make.fun/badge/boost-x-daily-20261226-2000.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261226-2000/muse-band/makefun-boost-x-20261226/rank.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261226-2000/muse-band/makefun-boost-x-20261226/reward.svg)](https://make.fun/bounty/boost-x-daily-20261226-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261226-2000)
 
 Four original English quote posts from @anandakakat, each answering a
 different new @makefunai post in the pool for the daily Boost round that
